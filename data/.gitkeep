@@ -1,0 +1,4 @@
+# This directory will contain your hand sign training data
+# Each word will have its own .pkl file (e.g., hello.pkl, yes.pkl, etc.)
+# Data will be collected using collect_data.py
+
